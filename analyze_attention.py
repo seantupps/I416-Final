@@ -75,7 +75,7 @@ def plot_attention_eight_panels(results):
         ax.set_xlim(-5, 45)
         ax.set_ylim(0, 1.1)
         ax.grid(True, alpha=0.1)
-        ax.legend(bbox_to_anchor=(1.01, 1), loc='upper left', fontsize=8)
+        # ax.legend(bbox_to_anchor=(1.01, 1), loc='upper left', fontsize=8)
 
     plt.xlabel("Days from Peak Event", fontsize=14)
     plt.suptitle("Eight-Panel Comparative Analysis of Collective Attention Span", fontsize=26, y=0.99)

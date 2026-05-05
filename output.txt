@@ -1,0 +1,46 @@
+﻿
+================================================================================
+ADVANCED NUMERICAL ANALYSIS BY CATEGORY
+================================================================================
+                        half_life       magnification stickiness   velocity
+                             mean   std          mean       mean       mean
+category                                                                   
+Crisis & Disaster            4.25  3.01       1739.83      31.19   76667.48
+Cultural Milestone           4.90  3.14      18857.45      83.77   29694.68
+Ephemeral Fad               10.56  7.68       4665.39     810.79    2944.62
+Legal Ruling                 2.00  0.47       1248.26      28.56    3196.92
+Planned Transition           3.40  5.02         69.29       0.39   53871.97
+Public Scandal               2.57  1.27        247.17      22.89   40984.00
+Scientific Breakthrough      1.70  0.67         40.43       0.50    8407.86
+Unexpected Death             1.50  0.53       1018.46       2.43  343151.05
+Unknown                      3.00   NaN         21.73       0.07     360.33
+
+================================================================================
+TECHNICAL OUTLIERS (KEY EVENT CASE STUDIES)
+================================================================================
+
+[TOP 3: MOST EXPLOSIVE (HIGHEST MAGNIFICATION)]
+             name            category  magnification
+54     PokΘmon_Go  Cultural Milestone  187960.222222
+73         Wordle       Ephemeral Fad   41502.000000
+33  Hurricane_Ian   Crisis & Disaster   13824.222222
+
+[TOP 3: MOST STICKY (HIGHEST BASELINE SHIFT)]
+             name            category   stickiness
+73         Wordle       Ephemeral Fad  7287.666667
+54     PokΘmon_Go  Cultural Milestone   823.888889
+33  Hurricane_Ian   Crisis & Disaster   244.333333
+
+[TOP 3: HIGHEST VELOCITY (FASTEST GROWTH)]
+                           name           category       velocity
+22                  David_Bowie   Unexpected Death  634285.090909
+47  November_2015_Paris_attacks  Crisis & Disaster  579337.500000
+60              Stephen_Hawking   Unexpected Death  510093.500000
+
+[LEAST PERSISTENT (FASTEST FORGOTTEN)]
+                                                 name  ... half_life
+1                                 2018_FIFA_World_Cup  ...         1
+4   2022_Hunga_Tonga-Hunga_Haapai_eruption_and_tsu...  ...         1
+15                                         Black_hole  ...         1
+
+[3 rows x 3 columns]
